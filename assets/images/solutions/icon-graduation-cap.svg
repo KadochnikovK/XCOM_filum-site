@@ -1,0 +1,17 @@
+
+<svg
+  class="lucide lucide-graduation-cap"
+  xmlns="http://www.w3.org/2000/svg"
+  width="26"
+  height="26"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="#0E507C"
+  stroke-width="1.7"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path vector-effect="non-scaling-stroke" d="M2 10l10-5 10 5-10 5z" />
+  <path vector-effect="non-scaling-stroke" d="M22 10v6" />
+  <path vector-effect="non-scaling-stroke" d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</svg>
