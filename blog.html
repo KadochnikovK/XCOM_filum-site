@@ -5,93 +5,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="assets/scss/style.css" />
+  <script src="assets/js/viewport-zoom.js"></script>
   <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
   <title>Filum — блог</title>
 </head>
 
 <body>
   <header>
-    <div class="mobile-only container">
-      <div class="hamburger">
-        <div class="header header--column container">
-          <div class="header__content container__content">
-            <div class="header__button-group">
-              <a href="#" class="header__button header__button--grey header__button--circle"><img
-                  src="assets/images/icon-close.svg" alt="" /></a>
-            </div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <a class="mobile-lg weight-600" href="#">Каталог</a>
-              <a class="mobile-lg weight-600" href="brand.html">О бренде</a>
-              <a class="mobile-lg weight-600" href="suppliers.html">О поставщике</a>
-              <a class="mobile-lg weight-600" href="where-to-buy.html">Где купить</a>
-              <a class="mobile-lg weight-600" href="support.html">Поддержка</a>
-              <a class="mobile-lg weight-600" href="certificates.html">Сертификаты</a>
-              <a class="mobile-lg weight-600" href="promo.html">Акции</a>
-              <a class="mobile-lg weight-600" href="news.html">Новости</a>
-              <a class="mobile-lg weight-600" href="contacts.html">Контакты</a>
-            </div>
-          </div>
-          <div class="container__content">
-            <div class="divider divider--bright"></div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-phone.svg" style="width: 16px; margin-bottom: auto" />
-                <a class="mobile-xl weight-600" href="#">+7 (495) 367-12-56</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-mail.svg" style="width: 16px; margin-bottom: auto" alt="" />
-                <a class="mobile-base" href="#">sale@filum.ru</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-map.svg" style="width: 16px; margin-bottom: auto" alt="" />
-                <a class="mobile-base" href="#">г. Москва, Кронштадтский бульвар, 3А</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-map.svg" style="width: 16px; margin-bottom: auto; opacity: 0"
-                  alt="" />
-                <a class="mobile-base text-grey-1" href="#">Пн–Пт: 9:00–18:00</a>
-              </div>
-            </div>
-          </div>
-          <div class="container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue icon-block--padded">
-                    <img src="assets/images/icon-contacts-vk.svg" alt="vk" />
-                  </div>
-                </a>
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue icon-block--padded">
-                    <img src="assets/images/icon-contacts-youtube.svg" alt="youtube" />
-                  </div>
-                </a>
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue icon-block--padded">
-                    <img src="assets/images/icon-contacts-tg.svg" alt="tg" />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <a href="#"> <img src="assets/images/logo.svg" alt="Filum" /></a>
-              </div>
-
-              <div class="links__link-block">
-                <a href="#" class="text-grey-1">© 2026 Filum. Все права защищены.</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
     <div class="mobile-only">
       <div class="header container">
         <div class="header__content container__content">
@@ -103,7 +23,7 @@
           <div class="header__button-group">
             <a href="#" class="header__button header__button--circle"><img src="assets/images/icon-phone.svg"
                 alt="" /></a>
-            <a href="#" class="header__button header__button--circle header__button--outline"><img
+            <a href="#" class="header__button header__button--circle header__button--outline" data-open-search-mobile aria-label="Поиск"><img
                 src="assets/images/icon-search.svg" alt="" /></a>
           </div>
         </div>
@@ -120,7 +40,7 @@
             <input type="text" class="input" placeholder="Найти товары, категории..." />
           </div>
           <div class="header__button-group">
-            <a href="#" class="header__button"><img src="assets/images/icon-phone.svg" alt="" />+7 (495) 367-12-56</a>
+            <a href="tel:+74953671256" class="header__button"><img src="assets/images/icon-phone.svg" alt="" />+7 (495) 367-12-56</a>
             <a href="#" class="header__button header__button--outline"><img src="assets/images/icon-profile.svg" alt="" /> Войти</a>
           </div>
         </div>
@@ -188,9 +108,9 @@
           </div>
         </div>
         <div class="hero__image">
-          <img src="assets/images/blog/hero-desktop.png" class="hero__image-content desktop-only"
+          <img src="assets/images/blog/hero-desktop.webp" class="hero__image-content desktop-only"
             alt="Рабочее место с техникой Filum" />
-          <img src="assets/images/blog/hero-mobile.png" class="hero__image-content mobile-only"
+          <img src="assets/images/blog/hero-mobile.webp" class="hero__image-content mobile-only"
             alt="Рабочее место с техникой Filum" />
         </div>
       </div>
@@ -199,15 +119,19 @@
     <section class="container blog-intro">
       <div class="container__content">
         <div class="grid grid--2-desktop">
-          <div class="card card--offer card--tall-image">
-            <img src="assets/images/solutions/offer-puzzle.png" class="card__media" alt="" />
+          <div class="card card--offer card--offer--puzzle">
+            <div class="card__media">
+              <img src="assets/images/solutions/offer-puzzle.webp" alt="" />
+            </div>
             <div class="card__body">
               <h3 class="card__title">Решение под задачу</h3>
               <p class="card__text">Не отдельные товары, а готовая логика закупки, комплектации и поставки.</p>
             </div>
           </div>
-          <div class="card card--offer">
-            <img src="assets/images/solutions/offer-b2b.png" class="card__media" alt="" />
+          <div class="card card--offer card--offer--b2b">
+            <div class="card__media">
+              <img src="assets/images/solutions/offer-b2b.webp" alt="" />
+            </div>
             <div class="card__body">
               <h3 class="card__title">B2B-подход</h3>
               <p class="card__text">Документы, сроки, замены, повторяемость партий и поддержка менеджера.</p>
@@ -335,7 +259,7 @@
         <div class="grid grid--3-desktop">
           <div class="card">
             <div class="card__content">
-              <img class="card__image" src="assets/images/blog/example-guides.png" alt="Гайды" />
+              <img class="card__image" src="assets/images/blog/example-guides.webp" alt="Гайды" />
               <div class="card__text-group card__text-group--column">
                 <div class="card__text card__text--main">Гайды</div>
                 <div class="card__text">Пример комплекта можно заменить реальным составом товаров Filum и привязать к
@@ -345,7 +269,7 @@
           </div>
           <div class="card">
             <div class="card__content">
-              <img class="card__image" src="assets/images/blog/example-reviews.png" alt="Обзоры" />
+              <img class="card__image" src="assets/images/blog/example-reviews.webp" alt="Обзоры" />
               <div class="card__text-group card__text-group--column">
                 <div class="card__text card__text--main">Обзоры</div>
                 <div class="card__text">Пример комплекта можно заменить реальным составом товаров Filum и привязать к
@@ -355,7 +279,7 @@
           </div>
           <div class="card">
             <div class="card__content">
-              <img class="card__image" src="assets/images/blog/example-checklists.png" alt="Чек-листы" />
+              <img class="card__image" src="assets/images/blog/example-checklists.webp" alt="Чек-листы" />
               <div class="card__text-group card__text-group--column">
                 <div class="card__text card__text--main">Чек-листы</div>
                 <div class="card__text">Пример комплекта можно заменить реальным составом товаров Filum и привязать к
@@ -477,7 +401,7 @@
           <div class="footer__title">Контакты</div>
           <div class="footer__link-block">
             <img src="assets/images/icon-contacts-phone.svg" />
-            <a class="mobile-md" href="#">+7 (495) 367-12-56</a>
+            <a class="mobile-md" href="tel:+74953671256">+7 (495) 367-12-56</a>
           </div>
           <div class="footer__link-block">
             <img src="assets/images/icon-contacts-mail.svg" alt="" />
@@ -599,7 +523,6 @@
   </div>
 </div>
 
-<script src="assets/js/hamburger.js"></script>
   <script src="assets/js/modal.js"></script>
   <script src="assets/js/navigation.js"></script>
 </body>

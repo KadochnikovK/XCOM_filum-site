@@ -5,6 +5,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="assets/scss/style.css" />
+  <script src="assets/js/viewport-zoom.js"></script>
   <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
   <title>Filum — бренд</title>
 </head>
@@ -12,94 +13,6 @@
 <body>
 
   <header>
-    <div class="mobile-only container">
-      <div class="hamburger">
-        <div class="header header--column container">
-          <div class="header__content container__content">
-            <div class="header__button-group">
-              <a href="#" class="header__button header__button--grey header__button--circle"><img
-                  src="assets/images/icon-close.svg" alt="" /></a>
-
-            </div>
-          </div>
-          <div class="header__content header__content--full container__content">
-
-            <div class="links links--big-gap">
-              <a class="mobile-lg weight-600" href="#">Каталог</a>
-              <a class="mobile-lg weight-600" href="#">О бренде</a>
-              <a class="mobile-lg weight-600" href="#">О поставщике</a>
-              <a class="mobile-lg weight-600" href="#">Где купить</a>
-              <a class="mobile-lg weight-600" href="#">Поддержка</a>
-              <a class="mobile-lg weight-600" href="#">Сертификаты</a>
-              <a class="mobile-lg weight-600" href="#">Акции</a>
-              <a class="mobile-lg weight-600" href="#">Новости</a>
-              <a class="mobile-lg weight-600" href="#">Контакты</a>
-
-            </div>
-
-          </div>
-          <div class="container__content">
-            <div class="divider divider--bright"></div>
-          </div>
-          <div class="header__content header__content--full container__content">
-
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-phone.svg" style="width: 16px;margin-bottom: auto;">
-                <a class="mobile-xl weight-600" href="#">+7 (495) 367-12-56</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-mail.svg" style="width: 16px; margin-bottom: auto;" alt="">
-                <a class="mobile-base" href="#">sale@filum.ru</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-map.svg" style="width: 16px; margin-bottom: auto; " alt="">
-                <a class="mobile-base" href="#">г. Москва, Кронштадтский бульвар, 3А</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-map.svg" style="width: 16px; margin-bottom: auto; opacity: 0;"
-                  alt="">
-                <a class="mobile-base text-grey-1" href="#">Пн–Пт: 9:00–18:00</a>
-              </div>
-
-            </div>
-
-          </div>
-          <div class="container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue">
-                    <img src="assets/images/icon-contacts-vk.svg" alt="vk">
-                  </div>
-                </a>
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue">
-                    <img src="assets/images/icon-contacts-youtube.svg" alt="youtube">
-                  </div>
-                </a>
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue">
-                    <img src="assets/images/icon-contacts-tg.svg" alt="tg">
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <a href="#"> <img src="assets/images/logo.svg" alt="Filum"></a>
-              </div>
-
-              <div class="links__link-block">
-                <a href="#" class="text-grey-1">© 2026 Filum. Все права защищены.</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
     <div class="mobile-only">
       <div class="header container">
         <div class="header__content container__content">
@@ -111,25 +24,63 @@
           <div class="header__button-group">
             <a href="#" class="header__button header__button--circle"><img src="assets/images/icon-phone.svg"
                 alt="" /></a>
-            <a href="#" class="header__button header__button--circle header__button--outline"><img
+            <a href="#" class="header__button header__button--circle header__button--outline" data-open-search-mobile aria-label="Поиск"><img
                 src="assets/images/icon-search.svg" alt="" /></a>
           </div>
         </div>
       </div>
     </div>
     <div class="desktop-only">
-      <div class="header container">
+      <div class="header container header--search" data-search>
         <div class="header__content container__content">
           <div class="header__button-group">
 
             <a href="#"><img src="assets/images/logo.svg" alt="Filum" /></a>
           </div>
-          <div class="header__button-group" style="width: 100%; max-width: 700px;">
-            <input type="text" class="input" placeholder="Найти">
+          <div class="header__button-group header__search-group">
+            <input type="text" class="input header__search-input" placeholder="Найти" aria-label="Поиск по сайту" aria-expanded="false" autocomplete="off" data-search-input>
           </div>
           <div class="header__button-group">
-            <a href="#" class="header__button"><img src="assets/images/icon-phone.svg" alt="" />+7 (495) 367-12-56</a>
+            <a href="tel:+74953671256" class="header__button"><img src="assets/images/icon-phone.svg" alt="" />+7 (495) 367-12-56</a>
             <a href="#" class="header__button header__button--outline"><img src="assets/images/icon-profile.svg" alt="" /> Войти</a>
+          </div>
+        </div>
+        <div class="search-popup" data-search-popup>
+          <div class="search-popup__inner">
+            <div class="search-popup__history">
+              <div class="search-popup__head">
+                <div class="search-popup__title">История поиска</div>
+                <button type="button" class="search-popup__clear" data-search-clear>Очистить всё</button>
+              </div>
+              <div class="search-popup__history-list" data-search-history>
+                <button type="button" class="search-popup__history-item" data-search-fill>
+                  <img src="assets/images/icon-history.svg" alt="" />
+                  <span>Клавиатура беспроводная</span>
+                </button>
+                <button type="button" class="search-popup__history-item" data-search-fill>
+                  <img src="assets/images/icon-history.svg" alt="" />
+                  <span>Патч-корды Cat6</span>
+                </button>
+                <button type="button" class="search-popup__history-item" data-search-fill>
+                  <img src="assets/images/icon-history.svg" alt="" />
+                  <span>Коврик для мыши</span>
+                </button>
+                <button type="button" class="search-popup__history-item" data-search-fill>
+                  <img src="assets/images/icon-history.svg" alt="" />
+                  <span>Кресло офисное</span>
+                </button>
+              </div>
+            </div>
+            <div class="search-popup__popular">
+              <div class="search-popup__popular-title">Популярные запросы</div>
+              <div class="search-popup__chips">
+                <button type="button" class="search-popup__chip" data-search-fill>мышь беспроводная</button>
+                <button type="button" class="search-popup__chip" data-search-fill>клавиатура механическая</button>
+                <button type="button" class="search-popup__chip" data-search-fill>удлинитель 5м</button>
+                <button type="button" class="search-popup__chip" data-search-fill>патч-корд cat6 1м</button>
+                <button type="button" class="search-popup__chip" data-search-fill>коврик xl</button>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -182,8 +133,8 @@
   </div>
   <main>
     <section class="hero hero--brand">
-      <img class="hero__bg" src="assets/images/brand/hero-bg.png" alt="" />
-      <img class="hero__products" src="assets/images/brand/hero-products.png" alt="" />
+      <img class="hero__bg" src="assets/images/brand/hero-bg.webp" alt="" />
+      <img class="hero__products" src="assets/images/brand/hero-products.webp" alt="" />
       <div class="container__content hero__content">
         <div class="headline-group headline-group--main">
           <div class="headline-group__subtitle">Надёжный производитель периферии</div>
@@ -221,7 +172,7 @@
                 <div class="label__text">мощность производства</div>
               </div>
             </div>
-            <img src="assets/images/image-setup.png" alt="" />
+            <img src="assets/images/image-setup.webp" alt="" />
           </div>
           <div class="about__text">
             <div class="text-block">
@@ -428,7 +379,7 @@
                 </div>
               </div>
             </div>
-            <img src="assets/images/image-map.png" alt="" />
+            <img src="assets/images/image-map.webp" alt="" />
           </div>
         </div>
 
@@ -471,7 +422,7 @@
         </div>
         <div class="grid grid--2-desktop">
           <div class="card" style="padding-bottom: 100px;">
-            <img src="assets/images/partner-01.png"
+            <img src="assets/images/partner-01.webp"
               style="position: absolute; bottom: 0; right: 0; transform: translateX(20%) translateY(5%);" alt="">
             <div class="card__content card__content--gap-extra" style="padding-right: 30%;">
               <div class="card__text card__text--main">Стабильное наличие</div>
@@ -481,7 +432,7 @@
           </div>
 
           <div class="card" style="padding-bottom: 100px;">
-            <img src="assets/images/partner-02.png"
+            <img src="assets/images/partner-02.webp"
               style="position: absolute; bottom: 0; right: 0; transform: translateX(20%) translateY(5%);" alt="">
             <div class="card__content card__content--gap-extra" style="padding-right: 30%;">
               <div class="card__text card__text--main">Понятная линейка</div>
@@ -491,7 +442,7 @@
           </div>
 
           <div class="card" style="padding-bottom: 100px;">
-            <img src="assets/images/partner-03.png"
+            <img src="assets/images/partner-03.webp"
               style="position: absolute; bottom: 0; right: 0; transform: translateX(20%) translateY(5%);" alt="">
             <div class="card__content card__content--gap-extra" style="padding-right: 30%;">
               <div class="card__text card__text--main">Гибкая логистика</div>
@@ -501,7 +452,7 @@
           </div>
 
           <div class="card" style="padding-bottom: 100px;">
-            <img src="assets/images/partner-04.png"
+            <img src="assets/images/partner-04.webp"
               style="position: absolute; bottom: 0; right: 0; transform: translateX(20%) translateY(10%);" alt="">
             <div class="card__content card__content--gap-extra" style="padding-right: 30%;">
               <div class="card__text card__text--main">Поддержка продаж</div>
@@ -561,7 +512,7 @@
         </div>
         <div class="grid grid--2">
           <div class="card card--row-desktop">
-            <img src="assets/images/certificate-01.png" class="card__image"
+            <img src="assets/images/certificate-01.webp" class="card__image"
               style="position: relative; top: 0; left: 0; right: 0" alt="" />
             <div class="card__content card__content--after card__content--small">
               <div class="card__text card__text--main">Декларации соответствия</div>
@@ -576,7 +527,7 @@
           </div>
 
           <div class="card card--row-desktop">
-            <img src="assets/images/certificate-02.png" class="card__image"
+            <img src="assets/images/certificate-02.webp" class="card__image"
               style="position: relative; top: 0; left: 0; right: 0" alt="" />
             <div class="card__content card__content--after card__content--small">
               <div class="card__text card__text--main">Медиаматериалы</div>
@@ -592,7 +543,7 @@
           </div>
 
           <div class="card card--row-desktop">
-            <img src="assets/images/certificate-03.png" class="card__image"
+            <img src="assets/images/certificate-03.webp" class="card__image"
               style="position: relative; top: 0; left: 0; right: 0" alt="" />
             <div class="card__content card__content--after card__content--small">
               <div class="card__text card__text--main">Карточки товаров</div>
@@ -608,7 +559,7 @@
           </div>
 
           <div class="card card--row-desktop">
-            <img src="assets/images/certificate-04.png" class="card__image"
+            <img src="assets/images/certificate-04.webp" class="card__image"
               style="position: relative; top: 0; left: 0; right: 0" alt="" />
             <div class="card__content card__content--after card__content--small">
               <div class="card__text card__text--main">Гарантийные условия</div>
@@ -869,7 +820,7 @@
           <div class="footer__title">Контакты</div>
           <div class="footer__link-block">
             <img src="assets/images/icon-contacts-phone.svg" />
-            <a class="mobile-md" href="#">+7 (495) 367-12-56</a>
+            <a class="mobile-md" href="tel:+74953671256">+7 (495) 367-12-56</a>
           </div>
           <div class="footer__link-block">
             <img src="assets/images/icon-contacts-mail.svg" alt="" />
@@ -991,7 +942,7 @@
   </div>
 </div>
 
-<script src="assets/js/hamburger.js"></script>
+  <script src="assets/js/search.js"></script>
   <script src="assets/js/modal.js"></script>
   <script src="assets/js/navigation.js"></script>
 </body>

@@ -5,93 +5,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="stylesheet" href="assets/scss/style.css" />
+  <script src="assets/js/viewport-zoom.js"></script>
   <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
   <title>Filum — главная страница</title>
 </head>
 
 <body>
   <header>
-    <div class="mobile-only container">
-      <div class="hamburger">
-        <div class="header header--column container">
-          <div class="header__content container__content">
-            <div class="header__button-group">
-              <a href="#" class="header__button header__button--grey header__button--circle"><img
-                  src="assets/images/icon-close.svg" alt="" /></a>
-            </div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <a class="mobile-lg weight-600" href="#">Каталог</a>
-              <a class="mobile-lg weight-600" href="brand.html">О бренде</a>
-              <a class="mobile-lg weight-600" href="suppliers.html">О поставщике</a>
-              <a class="mobile-lg weight-600" href="where-to-buy.html">Где купить</a>
-              <a class="mobile-lg weight-600" href="support.html">Поддержка</a>
-              <a class="mobile-lg weight-600" href="certificates.html">Сертификаты</a>
-              <a class="mobile-lg weight-600" href="promo.html">Акции</a>
-              <a class="mobile-lg weight-600" href="news.html">Новости</a>
-              <a class="mobile-lg weight-600" href="contacts.html">Контакты</a>
-            </div>
-          </div>
-          <div class="container__content">
-            <div class="divider divider--bright"></div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-phone.svg" style="width: 16px; margin-bottom: auto" />
-                <a class="mobile-xl weight-600" href="#">+7 (495) 367-12-56</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-mail.svg" style="width: 16px; margin-bottom: auto" alt="" />
-                <a class="mobile-base" href="#">sale@filum.ru</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-map.svg" style="width: 16px; margin-bottom: auto" alt="" />
-                <a class="mobile-base" href="#">г. Москва, Кронштадтский бульвар, 3А</a>
-              </div>
-              <div class="links__link-block">
-                <img src="assets/images/icon-contacts-map.svg" style="width: 16px; margin-bottom: auto; opacity: 0"
-                  alt="" />
-                <a class="mobile-base text-grey-1" href="#">Пн–Пт: 9:00–18:00</a>
-              </div>
-            </div>
-          </div>
-          <div class="container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue icon-block--padded">
-                    <img src="assets/images/icon-contacts-vk.svg" alt="vk" />
-                  </div>
-                </a>
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue icon-block--padded">
-                    <img src="assets/images/icon-contacts-youtube.svg" alt="youtube" />
-                  </div>
-                </a>
-                <a href="#">
-                  <div class="icon-block icon-block--small icon-block--blue icon-block--padded">
-                    <img src="assets/images/icon-contacts-tg.svg" alt="tg" />
-                  </div>
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="header__content header__content--full container__content">
-            <div class="links links--big-gap">
-              <div class="links__link-block">
-                <a href="#"> <img src="assets/images/logo.svg" alt="Filum" /></a>
-              </div>
-
-              <div class="links__link-block">
-                <a href="#" class="text-grey-1">© 2026 Filum. Все права защищены.</a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
     <div class="mobile-only">
       <div class="header container">
         <div class="header__content container__content">
@@ -103,7 +23,7 @@
           <div class="header__button-group">
             <a href="#" class="header__button header__button--circle"><img src="assets/images/icon-phone.svg"
                 alt="" /></a>
-            <a href="#" class="header__button header__button--circle header__button--outline"><img
+            <a href="#" class="header__button header__button--circle header__button--outline" data-open-search-mobile aria-label="Поиск"><img
                 src="assets/images/icon-search.svg" alt="" /></a>
           </div>
         </div>
@@ -119,7 +39,7 @@
             <input type="text" class="input" placeholder="Найти товары, категории..." />
           </div>
           <div class="header__button-group">
-            <a href="#" class="header__button"><img src="assets/images/icon-phone.svg" alt="" />+7 (495) 367-12-56</a>
+            <a href="tel:+74953671256" class="header__button"><img src="assets/images/icon-phone.svg" alt="" />+7 (495) 367-12-56</a>
             <a href="#" class="header__button header__button--outline"><img src="assets/images/icon-profile.svg" alt="" /> Войти</a>
           </div>
         </div>
@@ -174,8 +94,8 @@
   <main>
 
     <section class="home-hero container">
-      <img class="home-hero__photo mobile-only" src="assets/images/home/hero-mobile.png" alt="" />
-      <img class="home-hero__photo desktop-only" src="assets/images/home/hero-bg.png" alt="" />
+      <img class="home-hero__photo mobile-only" src="assets/images/home/hero-mobile.webp" alt="" />
+      <img class="home-hero__photo desktop-only" src="assets/images/home/hero-bg.webp" alt="" />
       <div class="container__content">
         <nav class="breadcrumbs breadcrumbs--on-dark">
           <span class="breadcrumbs__item breadcrumbs__item--current">Главная</span>
@@ -231,42 +151,42 @@
         </div>
         <div class="grid grid--3-desktop">
           <article class="card card--solution card--media">
-            <img class="card__media" src="assets/images/home/direction-sks.png" alt="" />
+            <img class="card__media" src="assets/images/home/direction-sks.webp" alt="" />
             <div class="card__body card__body--media">
               <h3 class="card__title">СКС и кабельная продукция</h3>
               <p class="card__text">Патч-корды, кабели, розетки, модули и комплектующие для сетей.</p>
             </div>
           </article>
           <article class="card card--solution card--media">
-            <img class="card__media" src="assets/images/home/direction-periphery.png" alt="" />
+            <img class="card__media" src="assets/images/home/direction-periphery.webp" alt="" />
             <div class="card__body card__body--media">
               <h3 class="card__title">Периферия и аксессуары</h3>
               <p class="card__text">Клавиатуры, мыши, гарнитуры, адаптеры и аксессуары для рабочих мест.</p>
             </div>
           </article>
           <article class="card card--solution card--media">
-            <img class="card__media" src="assets/images/home/direction-office.png" alt="" />
+            <img class="card__media" src="assets/images/home/direction-office.webp" alt="" />
             <div class="card__body card__body--media">
               <h3 class="card__title">Офисная техника и мебель</h3>
               <p class="card__text">Кресла, кронштейны и практичные решения для офисного пространства.</p>
             </div>
           </article>
           <article class="card card--solution card--media">
-            <img class="card__media" src="assets/images/home/direction-electric.png" alt="" />
+            <img class="card__media" src="assets/images/home/direction-electric.webp" alt="" />
             <div class="card__body card__body--media">
               <h3 class="card__title">Электрика</h3>
               <p class="card__text">Сетевые фильтры, удлинители и элементы питания для техники.</p>
             </div>
           </article>
           <article class="card card--solution card--media">
-            <img class="card__media" src="assets/images/home/direction-pc-parts.png" alt="" />
+            <img class="card__media" src="assets/images/home/direction-pc-parts.webp" alt="" />
             <div class="card__body card__body--media">
               <h3 class="card__title">Комплектующие для ПК</h3>
               <p class="card__text">Корпуса, блоки питания, кабели и компоненты для сборки.</p>
             </div>
           </article>
           <article class="card card--solution card--media">
-            <img class="card__media" src="assets/images/home/direction-racks.png" alt="" />
+            <img class="card__media" src="assets/images/home/direction-racks.webp" alt="" />
             <div class="card__body card__body--media">
               <h3 class="card__title">Шкафы и стойки</h3>
               <p class="card__text">Телекоммуникационные шкафы, стойки и аксессуары для инфраструктуры.</p>
@@ -277,6 +197,72 @@
       </div>
     </section>
 
+    <section class="container home-solutions">
+      <div class="container__content">
+        <div class="headline-group">
+          <div class="headline-group__subtitle headline-group__subtitle--tag headline-group__subtitle--tag-lg text-blue-6">Решения для бизнеса</div>
+          <div class="text-block">
+            <h2 class="headline-group__title">Готовые сценарии вместо поиска отдельных товаров</h2>
+          </div>
+        </div>
+        <div class="grid grid--3-desktop">
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/solution-workplace.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Рабочее место сотрудника</h3>
+              <p class="card__text">Периферия, кабели, сетевые фильтры, кресло и аксессуары в одном комплекте.
+              </p>
+            </div>
+            <a href="#" class="button">Подробнее</a>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/solution-classroom.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Учебный класс</h3>
+              <p class="card__text">Рабочие места, кабельная инфраструктура, периферия и документы для закупки.
+              </p>
+            </div>
+            <a href="#" class="button">Подробнее</a>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/solution-callcenter.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Call-центр</h3>
+              <p class="card__text">Повторяемые комплекты для операторов, наличие и понятная оптовая поставка.
+              </p>
+            </div>
+            <a href="#" class="button">Подробнее</a>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/solution-meeting.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Переговорная комната</h3>
+              <p class="card__text">Полный комплект периферии, СКС и аксессуаров для 50 рабочих мест — с
+                единой спецификацией и отгрузкой одной партией.</p>
+            </div>
+            <a href="#" class="button">Подробнее</a>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/solution-office.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Офис под ключ</h3>
+              <p class="card__text">Комплексная поставка продукции Filum под задачу: от ассортимента до
+                документов и сроков.</p>
+            </div>
+            <a href="#" class="button">Подробнее</a>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/solution-branch.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Все решения</h3>
+              <p class="card__text">Комплексная поставка продукции Filum под задачу: от ассортимента до
+                документов и сроков.</p>
+            </div>
+            <a href="#home-request" class="button button--project">Запросить проектную поставку</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
     <section class="container home-advantages">
       <div class="container__content">
@@ -288,28 +274,28 @@
         </div>
         <div class="promo-row">
           <div class="card card--principle">
-            <img src="assets/images/home/advantage-photo-2.png" alt="" />
+            <img src="assets/images/home/advantage-photo-2.webp" alt="" />
             <div class="card__content card__content--gap-extra">
               <div class="card__text card__text--main">Качество за разумную цену</div>
               <div class="card__text">Практичные товары без переплаты за лишний функционал.</div>
             </div>
           </div>
           <div class="card card--principle">
-            <img src="assets/images/home/advantage-photo-3.png" alt="" />
+            <img src="assets/images/home/advantage-photo-3.webp" alt="" />
             <div class="card__content card__content--gap-extra">
               <div class="card__text card__text--main">Широкий ассортимент</div>
               <div class="card__text">Закрываем офисные, ИТ и инфраструктурные задачи.</div>
             </div>
           </div>
           <div class="card card--principle">
-            <img src="assets/images/home/advantage-photo-4.png" alt="" />
+            <img src="assets/images/home/advantage-photo-4.webp" alt="" />
             <div class="card__content card__content--gap-extra">
               <div class="card__text card__text--main">Наличие и поставки</div>
               <div class="card__text">Помогаем планировать закупки и повторяемые партии.</div>
             </div>
           </div>
           <div class="card card--principle">
-            <img src="assets/images/home/advantage-photo-1.png" alt="" />
+            <img src="assets/images/home/advantage-photo-1.webp" alt="" />
             <div class="card__content card__content--gap-extra">
               <div class="card__text card__text--main">Партнёрские условия</div>
               <div class="card__text">Индивидуальная работа с реселлерами и дистрибьюторами.</div>
@@ -318,14 +304,14 @@
         </div>
         <div class="promo-row">
           <div class="card card--principle">
-            <img src="assets/images/home/doc-card-2.png" alt="" />
+            <img src="assets/images/home/doc-card-2.webp" alt="" />
             <div class="card__content card__content--gap-extra">
               <div class="card__text card__text--main">Документы и поддержка</div>
               <div class="card__text">Сертификаты, карточки товаров и сопровождение заявки.</div>
             </div>
           </div>
           <div class="card card--principle">
-            <img src="assets/images/home/doc-card-1.png" alt="" />
+            <img src="assets/images/home/doc-card-1.webp" alt="" />
             <div class="card__content card__content--gap-extra">
               <div class="card__text card__text--main">Удобство закупок</div>
               <div class="card__text">Сценарии, комплекты и понятный путь к коммерческому предложению.</div>
@@ -335,6 +321,63 @@
       </div>
     </section>
 
+    <section class="container home-products">
+      <div class="container__content">
+        <div class="headline-group">
+          <div class="headline-group__subtitle headline-group__subtitle--tag headline-group__subtitle--tag-lg text-blue-6">Популярное для закупок</div>
+          <div class="text-block">
+            <h2 class="headline-group__title">Популярные товары для корпоративных закупок</h2>
+          </div>
+        </div>
+        <div class="grid grid--4-desktop">
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/news-card-1.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Сетевой фильтр на 8 розеток Schuko</h3>
+              <p class="card__text">Для рабочих мест и офисной техники.</p>
+            </div>
+            <div class="home-product__buttons">
+              <a href="#" class="button">Подробнее</a>
+              <a href="#home-request" class="button button--outline">Запросить цену</a>
+            </div>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/news-card-2.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Комплект клавиатура + мышь</h3>
+              <p class="card__text">Базовое оснащение рабочих мест.</p>
+            </div>
+            <div class="home-product__buttons">
+              <a href="#" class="button">Подробнее</a>
+              <a href="#home-request" class="button button--outline">Запросить цену</a>
+            </div>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/news-card-3.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Патч-корды и кабели СКС</h3>
+              <p class="card__text">Для сетевой инфраструктуры офиса.</p>
+            </div>
+            <div class="home-product__buttons">
+              <a href="#" class="button">Подробнее</a>
+              <a href="#home-request" class="button button--outline">Запросить цену</a>
+            </div>
+          </article>
+          <article class="card card--solution card--media">
+            <img class="card__media" src="assets/images/home/news-card-4.webp" alt="" />
+            <div class="card__body card__body--media">
+              <h3 class="card__title">Офисные кресла Filum</h3>
+              <p class="card__text">Комфорт для массовой комплектации.</p>
+            </div>
+            <div class="home-product__buttons">
+              <a href="#" class="button">Подробнее</a>
+              <a href="#home-request" class="button button--outline">Запросить цену</a>
+            </div>
+          </article>
+        </div>
+        <button type="button" class="home-section-button">Перейти в каталог</button>
+      </div>
+    </section>
 
     <section class="container home-stats">
       <div class="container__content">
@@ -376,6 +419,54 @@
       </div>
     </section>
 
+    <section class="container home-news">
+      <div class="container__content">
+        <div class="headline-group">
+          <div class="headline-group__subtitle headline-group__subtitle--tag headline-group__subtitle--tag-lg text-blue-6">Новости Filum</div>
+          <div class="text-block">
+            <h2 class="headline-group__title">Новости, обновления и полезные материалы</h2>
+          </div>
+        </div>
+        <div class="grid grid--2-desktop">
+          <article class="news-card">
+            <div class="news-card__meta"><span>10.06.2026</span><span>Ассортимент</span></div>
+            <h3 class="news-card__title">Новые решения для оснащения рабочих мест</h3>
+            <p class="news-card__text">Подборки товаров для компаний, которые обновляют офисы и филиалы.</p>
+          </article>
+          <article class="news-card">
+            <div class="news-card__meta"><span>03.06.2026</span><span>Партнёрам</span></div>
+            <h3 class="news-card__title">Обновлены материалы для реселлеров</h3>
+            <p class="news-card__text">Презентации, карточки и шаблоны для быстрого запуска продаж.</p>
+          </article>
+          <article class="news-card">
+            <div class="news-card__meta"><span>28.05.2026</span><span>СКС</span></div>
+            <h3 class="news-card__title">Как планировать кабельную инфраструктуру офиса</h3>
+            <p class="news-card__text">Короткая инструкция для закупщиков и технических специалистов.</p>
+          </article>
+          <article class="news-card">
+            <div class="news-card__meta"><span>20.05.2026</span><span>Закупки</span></div>
+            <h3 class="news-card__title">Комплекты для учебных классов и call‑центров</h3>
+            <p class="news-card__text">Сценарии поставки для массовых рабочих мест и повторяемых заказов.</p>
+          </article>
+        </div>
+        <div class="home-news__footer">
+          <a href="news.html" class="home-section-button">Все новости</a>
+          <div class="home-subscribe">
+            <div class="home-subscribe__intro">
+              <img src="assets/images/home/icon-check-circle-blue.svg" alt="" />
+              <div class="home-subscribe__body">
+                <div class="home-subscribe__title">Подписаться на новости и акции</div>
+                <p class="home-subscribe__text">Получайте свежие материалы первыми — без спама, только полезное.</p>
+              </div>
+            </div>
+            <form class="subscribe subscribe--home">
+              <input class="subscribe__input" type="email" placeholder="E-mail" />
+              <button type="submit" class="button subscribe__button">Подписаться</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <section class="container home-request" id="home-request">
       <div class="container__content">
@@ -479,7 +570,7 @@
           <div class="footer__title">Контакты</div>
           <div class="footer__link-block">
             <img src="assets/images/icon-contacts-phone.svg" />
-            <a class="mobile-md" href="#">+7 (495) 367-12-56</a>
+            <a class="mobile-md" href="tel:+74953671256">+7 (495) 367-12-56</a>
           </div>
           <div class="footer__link-block">
             <img src="assets/images/icon-contacts-mail.svg" alt="" />
@@ -601,7 +692,6 @@
   </div>
 </div>
 
-<script src="assets/js/hamburger.js"></script>
   <script src="assets/js/modal.js"></script>
   <script src="assets/js/navigation.js"></script>
 </body>

@@ -55,13 +55,13 @@
         var target = el || ensureModal();
         target.classList.remove('is-open');
         target.setAttribute('aria-hidden', 'true');
-        if (!document.querySelector('.modal.is-open')) {
-            document.body.style.overflow = '';
-        }
         var fzModal = document.getElementById('fz-modal');
         if (fzModal) {
             fzModal.classList.remove('is-open');
             fzModal.setAttribute('aria-hidden', 'true');
+        }
+        if (!document.querySelector('.modal.is-open')) {
+            document.body.style.overflow = '';
         }
         if (lastFocus && typeof lastFocus.focus === 'function') {
             lastFocus.focus();
@@ -95,6 +95,13 @@
         if (!label && field.id) {
             var linked = document.querySelector('label[for="' + field.id + '"]');
             if (linked) label = (linked.textContent || '').replace(/\s+/g, ' ').trim();
+        }
+        if (!label) {
+            var fieldWrap = field.closest('.form__field');
+            if (fieldWrap) {
+                var wrapLabel = fieldWrap.querySelector('.form__label');
+                if (wrapLabel) label = (wrapLabel.textContent || '').replace(/\s+/g, ' ').trim();
+            }
         }
         if (!label) label = field.getAttribute('placeholder') || '';
         return label.replace(/\s*\*\s*$/, '').replace(/\s+/g, ' ').trim();
@@ -310,6 +317,9 @@
     function init() {
         var forms = Array.prototype.slice.call(document.querySelectorAll('form'));
         forms.forEach(function (form, index) {
+            if (form.closest('#fz-modal') && form.id === 'fz-modal-form') {
+                
+            }
             prepareForm(form, index);
         });
         ensureModal();

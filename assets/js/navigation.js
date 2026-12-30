@@ -106,12 +106,14 @@
         if (!drawer) return;
         drawer.classList.add('is-open');
         drawer.setAttribute('aria-hidden', 'false');
+        lockPageScroll();
     }
 
     function closeDrawer() {
         if (!drawer) return;
         drawer.classList.remove('is-open');
         drawer.setAttribute('aria-hidden', 'true');
+        unlockPageScroll();
     }
 
     if (drawerOpenBtn && drawer) {
@@ -191,6 +193,19 @@
         }
 
         var cmSearch = catalogMobile.querySelector('.catalog-mobile__search-field input');
+
+        
+        
+        function submitSearch() {
+            if (!cmSearch) return;
+            var query = cmSearch.value.trim();
+            console.log('[search] запрос:', query);
+            catalogMobile.dispatchEvent(new CustomEvent('search:submit', {
+                bubbles: true,
+                detail: { query: query }
+            }));
+        }
+
         if (cmSearch) {
             cmSearch.addEventListener('input', function () {
                 var q = cmSearch.value.trim().toLowerCase();
@@ -199,7 +214,30 @@
                     item.style.display = !q || txt.indexOf(q) !== -1 ? '' : 'none';
                 });
             });
+            cmSearch.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    submitSearch();
+                }
+            });
         }
+
+        var cmSearchBtn = catalogMobile.querySelector('.catalog-mobile__search-btn');
+        if (cmSearchBtn) {
+            cmSearchBtn.addEventListener('click', submitSearch);
+        }
+
+        
+        document.querySelectorAll('[data-open-search-mobile]').forEach(function (btn) {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                closeDrawer();
+                openCatalogMobile();
+                var cmBody = catalogMobile.querySelector('.catalog-mobile__body');
+                if (cmBody) cmBody.scrollTop = 0;
+                if (cmSearch) cmSearch.focus();
+            });
+        });
     }
 
     document.addEventListener('keydown', function (e) {

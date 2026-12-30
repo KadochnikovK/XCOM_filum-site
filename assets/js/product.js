@@ -13,7 +13,7 @@ document.querySelectorAll('.product-gallery').forEach(function (gallery) {
       var img = thumb.querySelector('img');
       if (img) {
         main.src = img.dataset.full || img.src;
-        main.alt = img.alt;
+        if (img.alt) main.alt = img.alt;
       }
 
       thumbs.forEach(function (t) {
